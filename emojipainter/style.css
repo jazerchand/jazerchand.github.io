@@ -1,0 +1,45 @@
+html,body{
+    cursor: default;
+}
+
+.emoji_sitearea{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.emoji_navigator{
+    flex: 0.05;
+    padding: 2em;
+}
+
+.emoji_pickarea{
+    /* flex: 0.15; */
+    display: flex;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.emoji{
+    padding: 0.2em 0.5em;
+    margin-bottom: .5em;
+    border-radius: 8px;
+}
+
+.emoji:hover{
+    cursor: pointer;
+    background: #ffffff17;
+}
+
+.emoji_selected{
+    border: 1.5px solid #454545;
+    background: #ffffff17;
+}
+
+.emoji_canvasarea{
+    flex: 0.9;
+}
+
+canvas{
+    cursor: none;
+}
