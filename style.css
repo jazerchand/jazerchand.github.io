@@ -110,6 +110,15 @@ a:hover{
     background-color: #4488d6;
 }
 
+footer{
+    background-color: #2460a4;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2em;
+}
+
 /* .blog_post p{
     margin-block-start: .2em;
     margin-block-end: .2em;
